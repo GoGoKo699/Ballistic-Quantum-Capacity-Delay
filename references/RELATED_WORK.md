@@ -1,0 +1,21 @@
+# Related work
+
+## Transport and spatial access
+
+- Henry L. Haselgrove, *Optimal state encoding for quantum walks and quantum communication over spin systems* (2005). The finite-time transfer block and its singular vectors already identify the best wave packet in a spin-transfer problem. The present channel uses these spatial singular vectors as passive input and output modes for arbitrary bosonic states. [Paper](https://arxiv.org/abs/quant-ph/0404152)
+- Johan Åberg, Stefan Hengl, and Renato Renner, *Directed quantum communication*, New Journal of Physics 15, 033025 (2013). Their single-excitation spin-lattice setting identifies the half-reception threshold and gives sufficient spatial scaling for deliberately shaped wave packets. Sections 6–7 discuss the earlier one-dimensional cubic width and a higher-dimensional example. The present result gives the necessity of the front-width scale, the first crossing with an exact limiting constant, and the critical square aperture for a passive bosonic channel. [Paper](https://doi.org/10.1088/1367-2630/15/3/033025)
+- Vittorio Giovannetti and Rosario Fazio, *Information-capacity description of spin-chain correlations*, Physical Review A 71, 032314 (2005). Their end-to-end spin model uses a qubit amplitude-damping channel to quantify capacity. [Paper](https://doi.org/10.1103/PhysRevA.71.032314)
+- Chiao-Hsuan Wang, Fangxin Li, and Liang Jiang, *Quantum Capacities of Transducers* (2022). Their coupled-bosonic-chain calculation optimizes the steady transducer capacity across the frequency band. Here the waveguide evolves for a finite time from a prepared spatial state and the receiver collects a spatial block. [Paper](https://arxiv.org/abs/2203.00012)
+
+## Front kernels
+
+- Viktor Eisler and Zoltán Rácz, *Full Counting Statistics in a Propagating Quantum Front and Random Matrix Spectra*, Physical Review Letters 110, 060602 (2013). For a nearest-neighbor free-fermion domain wall, their correlation kernel is a sum of products of Bessel amplitudes and tends to the ordinary Airy kernel. The squared half-line propagation block here has the same kernel structure. [Paper](https://arxiv.org/abs/1211.2321)
+- Dan Betea, Jérémie Bouttier, and Harriet Walsh, *Multicritical Schur measures and higher-order analogues of the Tracy-Widom distribution* (2024). Equation (3.3) gives the higher-order discrete Bessel kernel. Their appendix C, including theorem 21, treats perturbed higher Airy kernels with odd phases and tuned relative scales. In the present tuned lattice the carrier-removed dispersion is a sum of sines. Its propagation coefficients are the Laurent coefficients of the same exponential, with the time-scaled sine amplitudes divided by two as the Laurent parameters. The half-line product of the resulting transfer block with its adjoint gives the corresponding correlation-kernel form up to the endpoint indexing. These are direct mathematical antecedents of both front kernels and the finite-detuning scaling. [Paper](https://arxiv.org/abs/2307.05303v3)
+- Hemlata Bhandari and P. Durganandini, *Light-cone and local front dynamics of a single-particle extended quantum walk* (2019). Their stationary-phase analysis establishes how degeneracy changes the spreading of a single-particle front for finite-range hopping. [Paper](https://arxiv.org/abs/1903.07838)
+
+A counting distribution describes occupation statistics at a moving edge. The capacity question instead uses the largest transmissivity of the entire accessible block. The project identifies the half-transmissivity spectral crossing as a sharp operational delay, rules out earlier crossings despite small precursor amplitudes, and derives the simultaneous detuning and endpoint-width requirements in the same model.
+
+## Quantum capacity
+
+- Michael M. Wolf, David Pérez-García, and Géza Giedke, *Quantum Capacities of Bosonic Channels*, Physical Review Letters 98, 130501 (2007). The pure-loss capacity and its degradability threshold supply the one-mode channel theory. [Paper](https://arxiv.org/abs/quant-ph/0606132)
+- Mark M. Wilde and Haoyu Qi, *Energy-constrained private and quantum capacities of quantum channels*, IEEE Transactions on Information Theory 64, 7802–7827 (2018). Their coding theorem and degradable Gaussian examples justify the mean-energy formulation. [Paper](https://arxiv.org/abs/1609.01997)
