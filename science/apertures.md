@@ -13,17 +13,26 @@ Write $`\eta_{a,b}(s)=\|H_s^{a,b}\|^2`$. The endpoint channel has positive unass
 
 ## The support scale is necessary at both endpoints
 
-In a bounded front window, the shifted-contour estimate gives
+In a bounded front window, let $`G_N`$ be the geometric sum with $`N`$ terms.
 
 ```math
-\sum_{i=0}^{B-1}\sum_{j=0}^{A-1}|U_{L+i+j}(t)|^2
-\le C\ell^{-2}e^{2s}
-\left(\sum_{i=0}^{B-1}e^{-2i/\ell}\right)
-\left(\sum_{j=0}^{A-1}e^{-2j/\ell}\right)
-\le C'e^{2s}\min(B/\ell,1)\min(A/\ell,1).
+G_N=\sum_{k=0}^{N-1}e^{-2k/\ell}.
 ```
 
-The sums can extend to infinity. Hence an $`o(\ell)`$ aperture at either endpoint forces all transmissivities to zero uniformly in a bounded front window, including when the other endpoint is a half-line. This gives a support requirement for every encoding and decoding in the model. For finite apertures above threshold, the leading singular modes give explicit passive sender and receiver mode matching.
+The sum can extend to infinity. The shifted-contour estimate gives
+
+```math
+\sum_{i=0}^{B-1}\sum_{j=0}^{A-1} |U_{L+i+j}(t)|^2
+\le C\ell^{-2}e^{2s} G_A G_B .
+```
+
+Since each sum is bounded by either its term count or the infinite sum,
+
+```math
+G_N\le C_0\ell\min(N/\ell,1).
+```
+
+Hence an $`o(\ell)`$ aperture at either endpoint forces all transmissivities to zero uniformly in a bounded front window, including when the other endpoint is a half-line. This gives a support requirement for every encoding and decoding in the model. For finite apertures above threshold, the leading singular modes give explicit passive sender and receiver mode matching.
 
 With one scaled half-line, any positive fixed width at the other endpoint eventually suffices within the scaled model. For example, for a unit vector $`f`$ supported on $`[0,a]`$, the full-line Airy transform $`U_0`$ is unitary and $`U_sf(x)=U_0f(x-s)`$. Hence
 
