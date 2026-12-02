@@ -1,0 +1,19 @@
+# Ballistic Quantum Capacity Delay
+
+> A passive vacuum bosonic lattice has zero unassisted quantum capacity at the ballistic front. The first positive-capacity time is set by a half-transmissivity crossing of a limiting spatial transfer operator.
+
+## Read the result
+
+- [Overview](README.md): Main time and aperture scales, results, and routes.
+- [Scientific account](science/README.md): Proof dependencies and operating assumptions.
+- [Channel model](science/channel.md): Passive singular modes, unassisted capacity, energy and spatial encoding.
+- [First crossing](science/front.md): Half-line norm convergence, threshold uniqueness and uniform exclusion of earlier times.
+- [Dispersion and tuning](science/dispersion.md): Reciprocal first- and third-neighbor example, detuned kernel and the simultaneous crossover to cubic scaling.
+- [Finite endpoint apertures](science/apertures.md): Critical equal-width endpoint access, unequal widths and all-time maxima for the two explicit dispersions.
+- [Prior work](references/RELATED_WORK.md): Earlier communication, kernel and capacity results.
+
+## Learn and reproduce
+
+- [Preskill bridge](learning/BRIDGE.md): Dilation, attenuation, degradability and a worked transfer matrix.
+- [Thirty milestones](learning/MILESTONES.md): Background and the main argument in prerequisite order.
+- [Verification](verification/README.md): Commands for continuum estimates, detuning and direct lattice checks.

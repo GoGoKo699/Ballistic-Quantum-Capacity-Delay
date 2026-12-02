@@ -15,7 +15,7 @@ Here $`v_*`$ is the maximum group velocity and $`\ell`$ is the width of the fron
 | Nearest-neighbor hopping | $`\ell=(L/2)^{1/3}`$ | 1.822343 |
 | Tuned first- and third-neighbor hopping | $`\ell=(3L/8)^{1/5}`$ | 1.818883 |
 
-In each row the threshold is the unique crossing of half transmissivity by the best spatial mode. The same threshold applies at every fixed positive mean photon budget. Each endpoint needs a number of sites on the scale $`\ell`$ to transmit near the front. The scientific account gives the critical width for equal intervals and the sensitivity of the fifth-order front to detuning.
+In each row the threshold is the unique crossing of half transmissivity by the best spatial mode. The same threshold applies at every fixed positive mean photon budget. Each endpoint needs a number of sites on the scale $`\ell`$ to transmit near the front. For equal intervals the critical widths are about 1.6024 front widths in the cubic model and 1.9192 in the fifth-order model. The fifth-order scale persists when the nonnegative relative hopping detuning is of order $`L^{-2/5}`$ or smaller.
 
 ## Read and reproduce
 
