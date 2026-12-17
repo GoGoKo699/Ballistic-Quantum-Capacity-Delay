@@ -78,7 +78,7 @@ The crossing value is a numerical estimate; its existence, positivity and unique
 
 ## Proof: uniform lattice limit and exclusion of earlier times
 
-For both dispersions the lossless contour estimate in [the front proof](front.md) and [the tuned proof](dispersion.md) takes the form, for $`0<a\le1`$ and real $`q\in[-\pi,\pi]`$,
+For both dispersions the lossless contour estimate in [the front proof](front.md) and [the tuned proof](dispersion.md) takes the form, for $`0\lt a\le1`$ and real $`q\in[-\pi,\pi]`$,
 
 ```math
 \mathrm{Im}E(q+ia)\le v_*a-c a|q|^{m-1}+C a^m .
@@ -104,7 +104,7 @@ The positive residual terms are bounded because $`t/w^m`$ and $`\kappa_Lt/w^{2r}
 
 For fixed $`t=(L+sw)/v_*`$, Taylor expansion on the scaled contour gives the phase $`p(x+y-s)+\alpha p^m/m`$ and damping $`-\beta p^{2r}/2`$, where $`x=i/w`$, $`y=j/w`$. The corresponding bounded-contour integrands converge with the integrable majorants above. Errors from higher Taylor terms vanish since $`w\to\infty`$; the factor $`t/t_0\to1`$ uses $`w=o(L)`$. Under the isometric embedding $`e_i\mapsto\sqrt w\,\mathbf1_{[i/w,(i+1)/w)}`$, the kernel has the squared-integrable uniform envelope $`C e^{s-x-y}`$. This establishes Hilbert–Schmidt convergence uniform on compact scaled-time intervals, hence convergence in operator norm. Restriction to the scaled apertures follows by multiplication by their indicators. The same exponential envelope holds for the continuum kernel by a shifted contour; the contour integrals are analytic in bounded complex neighborhoods, with exponential decay in positive real argument.
 
-The possibility of an earlier crossing escaping every compact scaled window must also be ruled out. Summing the squared lattice bound on $`t_0/2\le t\le t_0`$ gives $`\|K^{(L)}(t)\|^2\le C'e^{2s}`$. For $`0\le t<t_0/2`$, use a time-adapted contour width $`w_t=\max(\ell (t/t_0)^{1/m},d(t/t_0)^{1/(2r)},1)`$ and shift by $`1/w_t`$. The residual terms remain bounded; when $`w_t>1`$ one negative coefficient after scaling is of constant order, and when $`w_t=1`$ the integral bound is constant. The summed squared kernel bound is $`C'e^{-2(L-v_*t)/w_t}\le C'e^{-L/w}`$ for large $`L`$ since $`w_t\le w`$. Hence the entire early region is uniformly below threshold as $`L\to\infty`$.
+The possibility of an earlier crossing escaping every compact scaled window must also be ruled out. Summing the squared lattice bound on $`t_0/2\le t\le t_0`$ gives $`\|K^{(L)}(t)\|^2\le C'e^{2s}`$. For $`0\le t\lt t_0/2`$, use a time-adapted contour width $`w_t=\max(\ell (t/t_0)^{1/m},d(t/t_0)^{1/(2r)},1)`$ and shift by $`1/w_t`$. The residual terms remain bounded; when $`w_t>1`$ one negative coefficient after scaling is of constant order, and when $`w_t=1`$ the integral bound is constant. The summed squared kernel bound is $`C'e^{-2(L-v_*t)/w_t}\le C'e^{-L/w}`$ for large $`L`$ since $`w_t\le w`$. Hence the entire early region is uniformly below threshold as $`L\to\infty`$.
 
 ## Proof: existence, uniqueness and sign of the crossing
 
