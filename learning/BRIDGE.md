@@ -39,4 +39,10 @@ For the translation-invariant lattice, the transfer block at time $`t`$ contains
 
 The project proves convergence of the restricted propagator in operator norm and controls times earlier than the scaled front. These steps turn a profile for individual amplitudes into a bound over all wave packets. The squared largest singular value crosses $`1/2`$ at a unique scaled delay for half-line access. Finite windows truncate the limiting operator and make the number of accessible sites a second resource. Numerical quadratures locate the crossings. The operator convergence and the crossing proofs establish the scaling laws. [Front proof](../science/front.md) · [Finite apertures](../science/apertures.md)
 
+## Dark momentum is not enough
+
+Add a local vacuum-loss jump formed by the first difference of neighboring sites, with its phase chosen to vanish exactly at the fastest momentum. The bath is inaccessible, so the open-system input–output commutators still determine a pure-loss dilation after singular-mode decomposition. Read Preskill §§3.5.3 and 10.7.1–10.7.3 again: the criterion is the unconditional power transmissivity, not its value conditional on receiving no bath record.
+
+The first-difference decay is quadratic in the small mismatch from the carrier. A wave packet of wave number width of order the inverse cubic or fifth-order front width therefore accumulates growing attenuation over the travel time. The limiting Fourier multiplier has both the original phase and this dissipative magnitude. A width set by the square root of travel time resolves both the available spatial modes and the resulting Gaussian capacity delay. Increasing the order of the local difference raises the even order of the loss zero; when it exceeds the coherent phase degree, the lossless front is recovered. [Crossover and design rule](../science/dark-loss.md)
+
 The [30 milestones](MILESTONES.md) follow this route from hopping and channel dilation to the earliest coding time, aperture requirements, and sensitivity to detuning.

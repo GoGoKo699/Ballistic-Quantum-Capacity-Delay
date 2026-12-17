@@ -2,6 +2,8 @@
 
 > A passive vacuum bosonic lattice has zero unassisted quantum capacity at the ballistic front. The first positive-capacity time is set by a half-transmissivity crossing of a limiting spatial transfer operator.
 
+A specified passive vacuum Markovian loss model with the fastest carrier dark also admits an exact first-crossing law. Its front scale competes between the coherent phase width and the width from the even-order decay around the dark momentum. This changes both propagation delay and mandatory endpoint access. Loss is unobserved and every trial enters the channel.
+
 ## Read the result
 
 - [Overview](README.md): Main time and aperture scales, results, and routes.
@@ -10,10 +12,11 @@
 - [First crossing](science/front.md): Half-line norm convergence, threshold uniqueness and uniform exclusion of earlier times.
 - [Dispersion and tuning](science/dispersion.md): Reciprocal first- and third-neighbor example, detuned kernel and the simultaneous crossover to cubic scaling.
 - [Finite endpoint apertures](science/apertures.md): Critical equal-width endpoint access, unequal widths and all-time maxima for the two explicit dispersions.
+- [Dark-momentum loss](science/dark-loss.md): Local finite-difference loss jumps, unconditional channel, joint coherent/dissipative limiting kernel, Gaussian crossing, reservoir-order design rule and all-time endpoint access lower bound in the dissipative regimes.
 - [Prior work](references/RELATED_WORK.md): Earlier communication, kernel and capacity results.
 
 ## Learn and reproduce
 
 - [Preskill bridge](learning/BRIDGE.md): Dilation, attenuation, degradability and a worked transfer matrix.
 - [Thirty milestones](learning/MILESTONES.md): Background and the main argument in prerequisite order.
-- [Verification](verification/README.md): Commands for continuum estimates, detuning and direct lattice checks.
+- [Verification](verification/README.md): Commands for continuum estimates, detuning, dark-loss crossover, exact Poisson drift amplitudes and direct lattice checks.
