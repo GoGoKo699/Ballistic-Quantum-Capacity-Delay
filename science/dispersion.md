@@ -134,6 +134,10 @@ Hölder's inequality bounds this integral by the larger of the integrals of $`e^
 
 This proves $`s_\beta>0`$. Under the rescaling $`x\mapsto\beta^{1/3}x`$, one has $`\beta^{1/3}F_\beta(\beta^{1/3}x)\to\mathrm{Ai}(x)`$ by setting $`z=\beta^{-1/3}(p+i)`$ in the contour formula. For large $`\beta`$ the real part of the resulting polynomial exponent is bounded above by a negative quadratic in $`p`$ plus a constant. The same exponential kernel tails give Hilbert–Schmidt convergence on each translated half-line and uniform convergence on bounded delays. This proves the normalized continuum threshold limit quoted above.
 
+## Robustness against dark-momentum loss
+
+Curvature detuning changes the Hamiltonian phase, whereas a vacuum reservoir with an exact dark momentum changes its magnitude. The [dark-loss theorem](dark-loss.md) exhibits fixed-strength quadratic loss that dominates either designed coherent front: the delay and access widths then grow as the square root of distance. The order of the dark zero is an independent reservoir-design resource. Local third-difference jumps retain the fifth-order coherent front, whereas second-difference jumps introduce a fourth-order dissipative scale.
+
 ## Relation to front asymptotics
 
 Airy and higher-order stationary-phase kernels already appear in free-particle quantum-walk amplitudes and free-fermion fronts. Here the relevant operator arises by keeping the spatially accessible output block of an arbitrary bosonic input. Its largest singular value squared controls whether that spatial channel has positive unassisted quantum capacity. The detuning calculation gives a tuning tolerance for this communication threshold as the separation grows. [Bhandari and Durganandini, *Light-cone and local front dynamics of a single-particle extended quantum walk*](https://arxiv.org/abs/1903.07838) · [Eisler and Rácz, *Full Counting Statistics in a Propagating Quantum Front and Random Matrix Spectra*](https://arxiv.org/abs/1211.2321)

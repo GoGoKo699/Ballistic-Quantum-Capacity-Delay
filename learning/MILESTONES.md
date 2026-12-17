@@ -152,9 +152,9 @@ The first 12 milestones join the dynamics of a passive lattice to the operationa
 
 ### M25 Sensitivity to curvature detuning
 
-**At what detuning do the cubic and fifth-order terms compete?** Identify the dimensionless ratio controlling the two terms in the scaled Fourier phase. Connect bounded ratio to the interpolating kernel and large ratio to the restored cubic front after changing the front scale.
+**At what detuning do the cubic and fifth-order terms compete?** Identify the dimensionless ratio controlling the two terms in the scaled Fourier phase. Connect bounded ratio to the interpolating kernel and large ratio to the restored cubic front after changing the front scale. Contrast this Hamiltonian detuning with a vacuum reservoir that is dark at the carrier but has a quadratic decay around it.
 
-**Depends on** M17–M19 and M23–M24. [Detuning crossover](../science/dispersion.md)
+**Depends on** M17–M19 and M23–M24. [Detuning crossover](../science/dispersion.md) · [Dark-loss crossover](../science/dark-loss.md)
 
 ### M26 The finite-aperture kernel
 
@@ -164,24 +164,24 @@ The first 12 milestones join the dynamics of a passive lattice to the operationa
 
 ### M27 The necessary scale of spatial access
 
-**How small can the endpoint windows be while retaining a front-window communication opportunity?** Use a norm estimate to explain why an endpoint with $`o(\ell)`$ accessible sites misses the threshold in a bounded front window. For equal scaled windows, connect maximizing over delay to a critical aperture above which some arrival window permits positive capacity.
+**How small can the endpoint windows be while retaining a front-window communication opportunity?** Use a norm estimate to explain why an endpoint with $`o(\ell)`$ accessible sites misses the threshold in a bounded front window. For equal scaled windows, connect maximizing over delay to a critical aperture above which some arrival window permits positive capacity. Derive the corresponding access requirement for the dissipative scale and explain why Parseval gives an all-time obstruction there.
 
-**Depends on** M10, M19 and M26. [Critical aperture](../science/apertures.md)
+**Depends on** M10, M19 and M26. [Critical aperture](../science/apertures.md) · [Loss-dominated aperture obstruction](../science/dark-loss.md)
 
 ### M28 Reading the numerical evidence
 
-**What does a computed crossing establish?** Explain how truncation and quadrature approximate the limiting Hankel operator and how finite-lattice calculations test entry into its scaling regime. Interpret the reported constants as numerical estimates alongside the analytical scaling, existence and uniqueness results.
+**What does a computed crossing establish?** Explain how truncation and quadrature approximate the limiting Hankel operator and how finite-lattice calculations test entry into its scaling regime. Interpret the reported constants as numerical estimates alongside the analytical scaling, existence and uniqueness results. Verify the special coherent/dissipative matching where carrier-removed amplitudes are exact Poisson masses; explain why they are amplitudes, not heralding probabilities.
 
-**Depends on** M21–M22 and M24–M27. [Front verification](../verification/verify_front.py)
+**Depends on** M21–M22 and M24–M27. [Front verification](../verification/verify_front.py) · [Dark-loss verification](../verification/verify_dark_loss.py)
 
 ### M29 From antecedents to the operational contribution
 
-**Which pieces come from channel theory and front dynamics, and what does combining them resolve?** Attribute the pure-loss threshold, spatial singular-vector method and Airy correlations to their respective prior work. Explain how operator convergence and a uniform early bound supply a sharp first positive-capacity time for this access model.
+**Which pieces come from channel theory and front dynamics, and what does combining them resolve?** Attribute the pure-loss threshold, spatial singular-vector method and Airy correlations to their respective prior work. Explain how operator convergence and a uniform early bound supply a sharp first positive-capacity time for this access model. Attribute matched coherent/dissipative directionality to reservoir engineering, and distinguish the finite-time spatial communication threshold from frequency-domain transducer capacity.
 
 **Depends on** M12–M14, M19 and M21–M25. [Scientific account](../science/README.md) · [Front proof](../science/front.md)
 
 ### M30 The complete physical story
 
-**How do dispersion, aperture and coding jointly determine the propagation deadline?** Starting from the hopping law, identify the front scale, limiting transfer operator, optimal spatial mode and half-transmissivity crossing. State which clock and access resources the conclusion counts, and explain how changing curvature or restricting either aperture changes the attainable communication window.
+**How do dispersion, aperture and coding jointly determine the propagation deadline?** Starting from the hopping law, identify the front scale, limiting transfer operator, optimal spatial mode and half-transmissivity crossing. State which clock and access resources the conclusion counts, and explain how changing curvature, reservoir darkness order or restricting either aperture changes the attainable communication window. Compare first-, second- and third-difference local jumps at fixed loss strength, and identify why the dark plane wave itself is not a finite-width communication mode.
 
 **Depends on** M12 and M21–M29. [Full reading route](../science/README.md)
